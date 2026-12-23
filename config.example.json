@@ -1,0 +1,19 @@
+{
+  "vault": "",
+  "notes_folder": "Instagram Reels",
+  "library": "library",
+  "inbox": "~/Downloads",
+  "whisper_model": "mlx-community/whisper-large-v3-turbo",
+  "ideas": true,
+  "ideas_model": "claude-haiku-5-5",
+  "collections": {},
+  "default_themes": {
+    "How-to and tips": "teaches the viewer to do something: tutorials, techniques, advice",
+    "Ideas and opinions": "arguments, mindset, psychology, how someone thinks",
+    "Facts and explainers": "history, science, news, how things work",
+    "Tools and products": "apps, gear, books and things to buy or try",
+    "Places and food": "travel, restaurants, recipes, things to do",
+    "Entertainment": "made mainly to amuse or move: comedy, music, stories",
+    "Other": "only when none of the other themes fits"
+  }
+}

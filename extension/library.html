@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Reels library</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<body class="library closed">
+<header>
+  <h1 id="count">Reels</h1>
+  <input id="search" type="search" placeholder="Search titles, ideas and captions" aria-label="Search">
+  <select id="from" aria-label="Folder"></select>
+  <select id="theme" aria-label="Theme"></select>
+  <section id="run" class="run" aria-label="Progress" hidden></section>
+</header>
+<main><div id="grid"></div><p id="empty" hidden></p></main>
+<aside id="side" aria-label="Preview" hidden></aside>
+<script src="native.js"></script>
+<script src="library.js"></script>

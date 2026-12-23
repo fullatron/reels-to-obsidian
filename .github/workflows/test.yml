@@ -1,0 +1,16 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-latest # Apple silicon, with Swift and Node
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover tests
+      - run: node --test tests/collector.test.mjs
+      - run: swiftc -O tools/ocr.swift -o tools/ocr && tools/ocr extension/icon.png

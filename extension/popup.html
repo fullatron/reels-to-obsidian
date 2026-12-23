@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Reels to Obsidian</title>
+<link rel="stylesheet" href="style.css">
+<body class="popup" tabindex="-1">
+<header class="bar">
+  <img src="icon.png" alt="" width="20" height="20">
+  <span id="bar-title">Reels to Obsidian</span>
+  <button id="gear" class="icon" aria-label="Settings" title="Settings">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></svg>
+  </button>
+  <button id="back" class="icon" aria-label="Close settings" title="Close settings" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+</header>
+
+<div id="home" class="view">
+  <div>
+    <h1 id="title">Save reels to Obsidian</h1>
+    <p id="hint" class="soft">Open a saved folder, someone’s Reels tab or a single reel on Instagram, then click this icon again.</p>
+  </div>
+  <div id="controls" class="pick" hidden>
+    <fieldset id="limit" class="seg">
+      <legend>How many, newest first</legend>
+      <div>
+      <label><input type="radio" name="limit" value="25"><span>25</span></label>
+      <label><input type="radio" name="limit" value="100"><span>100</span></label>
+      <label><input type="radio" name="limit" value="0"><span>All</span></label>
+      </div>
+    </fieldset>
+    <button id="go" class="go">Get reels</button>
+  </div>
+  <button id="visit" class="go">Open Instagram</button>
+  <p id="status" class="soft" role="status" hidden></p>
+  <section id="run" class="run" aria-label="Progress" hidden></section>
+  <button id="all" class="link" hidden>See all reels</button>
+</div>
+
+<form id="settings" class="view" hidden>
+  <label class="field"><span>Find the ideas in each reel<small>Uses your Claude account. Without it, notes have only the caption, speech and on-screen text.</small></span>
+    <input id="set-ideas" type="checkbox" role="switch" class="switch"></label>
+  <label class="field" id="model-row"><span>Claude model</span><select id="set-model"></select></label>
+  <div class="field"><span>Notes are saved in<small id="set-where"></small></span></div>
+  <p id="set-said" class="soft" role="status">Changes apply to the next run.</p>
+</form>
+<script src="native.js"></script>
+<script src="popup.js"></script>
+</html>

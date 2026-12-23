@@ -1,0 +1,5 @@
+config.json
+library/
+tools/ocr
+__pycache__/
+.DS_Store

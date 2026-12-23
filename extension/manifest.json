@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Reels to Obsidian",
+  "version": "1.1.0",
+  "description": "Turns the Instagram Reels you save into Obsidian notes, using the reels tool on your Mac.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "nativeMessaging"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "action": {
+    "default_title": "Reels to Obsidian",
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  }
+}
